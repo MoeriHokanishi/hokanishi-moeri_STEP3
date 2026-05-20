@@ -1,9 +1,185 @@
-@charset "utf8"
 body{
     font-family: "Yu Gothic", "Helvetica", sans-serif;
-    background-color: #333;
+    background-color: #ede3bf;
     color: #333;
-    line-height: 50;
+    line-height: 1.6;
     margin: 0;
     padding: 0;
+}
+
+header,
+main,
+section,
+footer{
+    padding: 5px;
+}
+
+header{
+    color: white;
+    background-color: #0f4415;
+    text-align: center;
+    padding: auto;
+}
+
+a{
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 30px;
+    margin: 50px;
+}
+
+a:hover{
+    color: red;
+}
+
+#section1{
+    text-align: center;
+    padding: 20px;
+    margin: 50px;
+}
+
+.introduction-title{
+    color: #0f4415;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+}
+.introduction-title::after{
+    content: "";
+    display: block;
+    width: 115px;
+    height: 3px;
+    background-color: rgb(74, 124, 96);
+    margin: 3px auto;
+}
+
+.introduction-container img {
+    width: 60%;
+    border-radius: 24px;
+}
+
+#section2{
+    text-align: center;
+    padding: 20px;
+    margin: 50px;
+}
+
+.menu-title{
+    color: #0f4415;
+    text-align: center;
+    position: relative;
+}
+
+.menu-title::after{
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background-color: rgb(74, 124, 96);
+    margin: 3px auto;
+}
+
+.menu-container{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.menu-card{
+    width: 300px;
+    background-color: #fffaf5;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.menu-card:hover{
+    box-shadow: 0 0 20px gray;
+    transform: translateY(-6xp);
+}
+
+.menu-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 24px;
+}
+
+#section3{
+    text-align: center;
+    padding: 20px;
+    margin: 50px;
+}
+
+.contact-title{
+    color: #0f4415;
+    text-align: center;
+    position: relative;
+}
+
+.contact-title::after{
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: rgb(74, 124, 96);
+    margin: 3px auto;
+}
+
+.contact-form{
+    max-width: 900px;
+    margin: auto;
+    text-align: left;
+}
+
+.contact-form label{
+    color: #333;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 30px;
+    border: 1px solid #b4b4b4;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.contact-form textarea{
+    height: 180px;
+    resize: vertical;
+}
+
+.contact-form-button{
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    width: 100%;
+    padding: 20px;
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    background-color: #277a30;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.contact-form-button:hover{
+    background-color: #0f4415;
+}
+
+footer{
+    color: white;
+    text-align: center;
+    background-color: #0f4415;
+    padding: 40px;
 }

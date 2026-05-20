@@ -9,49 +9,75 @@
 </head>
 <body>
     <header>
-        <h1>TNG CAFE</h1>
-        <p>心安らぐ一杯をあなたに</p>
+        <h1 class="main-title">TNG CAFE</h1>
+        <p class="header-p"> 心安らぐ一杯をあなたに</p>
         <nav>
-            <ul>
-                <li><a href="#section1">Adout Us</a></li>
-                <li><a href="#section2">Menu</a></li>
-                <li><a href="#section3">Contact</a></li>
-            </ul>
+                <a href="#section1">About Us</a>
+                <a href="#section2">Menu</a>
+                <a href="#section3">Contact</a>
         </nav>
     </header>
+
     <main>
+
         <section id="section1">
-            <h2>About Us</h2>
-            <p>TNGCafeは自然の香りに包まれたリラックス空間を提供しています。<br>自家焙煎コーヒーと手作りスイーツで、穏やかな時間をお過ごしください。</p>
-            <img src="" alt="カフェの写真">
+            <h2 class="introduction-title">About Us</h2>
+            <div class="introduction-container">
+            <p >TNGCafeは自然の香りに包まれたリラックス空間を提供しています。<br>自家焙煎コーヒーと手作りスイーツで、穏やかな時間をお過ごしください。</p>
+            <img src="TNGimg/TNGCafe_photo.PNG" alt="カフェの写真">
+            </div>
         </section>
+
         <section id="section2">
-            <h3>Menu</h3>
-            <ul>
-                <li><img src="" alt="コーヒー"><br>ブレンドコーヒー</li>
-                <li><img src="" alt="ケーキ"><br>ベイクドチーズケーキ</li>
-                <li><img src="" alt="ラテ"><br>カフェラテ</li>
-            </ul>
+            <h2 class="menu-title">Menu</h2>
+
+            <div class="menu-container">
+
+                <div class="menu-card">
+                    <img src="TNGimg/coffee.jpg" alt="コーヒー">
+                    <h3>ブレンドコーヒー</h3>
+                </div>
+
+                <div class="menu-card">
+                <img src="TNGimg/cheesecake.jpg" alt="ケーキ">
+                <h3>ベイクドチーズケーキ</h3>
+                </div>
+
+                <div class="menu-card">
+                <img src="TNGimg/rate.jpg" alt="ラテ">
+                <h3>カフェラテ</h3>
+                </div>
+
+            </div>
         </section>
+
         <section id="section3">
-            <h4>Contact</h4>
-            <form action="/form.php" method="post">
+            <h2 class="contact-title">Contact</h2>
+            <form class="contact-form" action="/form.php" method="post">
+
             <div>
                 <label for="name">お名前：</label>
                 <input type="text" id="name" name="name">
             </div>
+
             <div>
                 <label for="email">メールアドレス：</label>
                 <input type="mail" id="email" name="email">
             </div>
+
             <div>
                 <label for="message">お問い合わせ内容：</label>
                 <textarea id="message" name="message"></textarea>
             </div>
-            <input type="submit" value="送信">
+
+            <button type="submit" class="contact-form-button">送信</button>
+
             </form>
+
         </section>
+
     </main>
+
     <footer>@20○○ TNG Cafe</footer>
 </body>
 </html>
