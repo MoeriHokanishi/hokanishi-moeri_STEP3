@@ -98,7 +98,7 @@ a:hover{
 }
 .menu-card:hover{
     box-shadow: 0 0 20px gray;
-    transform: translateY(-6xp);
+    transform: translateY(-6px);
 }
 
 .menu-card img{
